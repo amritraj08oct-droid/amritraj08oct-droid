@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="399" viewBox="0 0 920 399" role="img" aria-labelledby="title desc">
+<title id="title">DSA Lab inventory</title><desc id="desc">59 C source files in 9 topic folders. Stack: 25, Queue: 10, Arrays: 7, Sorting: 6, Linked-List: 4, Searching: 3, Recursion: 2, Graphs: 1, Trees: 1</desc>
+<rect x="1" y="1" width="918" height="397" rx="18" fill="#0e1324" stroke="#302742"/>
+<text x="30" y="36" fill="#bb9aff" font-size="14" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">DSA LAB</text>
+<text x="30" y="65" fill="#f4efff" font-size="24" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">Repository at a glance</text>
+<text x="890" y="36" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="400" text-anchor="end">dsa-in-c / main</text>
+<rect x="30" y="82" width="280" height="77" rx="12" fill="#1b1b35" stroke="#302742"/>
+<text x="46" y="119" fill="#bb9aff" font-size="29" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">59</text>
+<text x="46" y="143" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">C source files</text>
+<rect x="320" y="82" width="280" height="77" rx="12" fill="#1b1b35" stroke="#302742"/>
+<text x="336" y="119" fill="#bb9aff" font-size="29" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">9</text>
+<text x="336" y="143" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Topic folders</text>
+<rect x="610" y="82" width="280" height="77" rx="12" fill="#1b1b35" stroke="#302742"/>
+<text x="626" y="119" fill="#a6e3cf" font-size="22" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">15 Oct 2026</text>
+<text x="626" y="143" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Latest repository commit (UTC)</text>
+<text x="30" y="191" fill="#f4efff" font-size="17" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">File inventory by topic</text>
+<text x="890" y="191" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">Files, not problems solved</text>
+<text x="30" y="227" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Stack</text>
+<rect x="162" y="216" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="162" y="216" width="235.0" height="11" rx="5" fill="#bb9aff"/>
+<text x="431" y="227" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">25</text>
+<text x="30" y="258" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Queue</text>
+<rect x="162" y="247" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="162" y="247" width="94.0" height="11" rx="5" fill="#bb9aff"/>
+<text x="431" y="258" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">10</text>
+<text x="30" y="289" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Arrays</text>
+<rect x="162" y="278" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="162" y="278" width="65.8" height="11" rx="5" fill="#bb9aff"/>
+<text x="431" y="289" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">7</text>
+<text x="30" y="320" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Sorting</text>
+<rect x="162" y="309" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="162" y="309" width="56.4" height="11" rx="5" fill="#bb9aff"/>
+<text x="431" y="320" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">6</text>
+<text x="30" y="351" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Linked List</text>
+<rect x="162" y="340" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="162" y="340" width="37.6" height="11" rx="5" fill="#bb9aff"/>
+<text x="431" y="351" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">4</text>
+<text x="480" y="227" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Searching</text>
+<rect x="612" y="216" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="612" y="216" width="28.2" height="11" rx="5" fill="#8478d6"/>
+<text x="881" y="227" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">3</text>
+<text x="480" y="258" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Recursion</text>
+<rect x="612" y="247" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="612" y="247" width="18.8" height="11" rx="5" fill="#8478d6"/>
+<text x="881" y="258" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">2</text>
+<text x="480" y="289" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Graphs</text>
+<rect x="612" y="278" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="612" y="278" width="9.4" height="11" rx="5" fill="#8478d6"/>
+<text x="881" y="289" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">1</text>
+<text x="480" y="320" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Trees</text>
+<rect x="612" y="309" width="235" height="11" rx="5" fill="#27223d"/>
+<rect x="612" y="309" width="9.4" height="11" rx="5" fill="#8478d6"/>
+<text x="881" y="320" fill="#f4efff" font-size="15" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="end">1</text>
+<text x="30" y="379" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Source: public repository tree · updated by GitHub Actions</text>
+</svg>

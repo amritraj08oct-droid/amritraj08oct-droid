@@ -1,107 +1,62 @@
 <div align="center">
 
-# 👋 Hi, I'm Amrit Raj
+<img src="assets/hero.svg" width="100%" alt="Amrit Raj, Computer Science & Engineering student at Sister Nivedita University in Kolkata. Learn, build, repeat." />
 
-### B.Tech CSE Student | Aspiring Software Engineer | Hackathon Builder
-
-I’m a Computer Science student from Kolkata, India, focused on **C, C++, Java, Python, DSA, and practical software development**. I’m currently strengthening my fundamentals, building projects, and exploring how AI can be turned into useful products.
-
-<a href="https://github.com/amritraj08oct-droid"><img src="https://img.shields.io/badge/GitHub-amritraj08oct--droid-181717?style=for-the-badge&logo=github" /></a>
-<a href="https://www.linkedin.com/in/amrit-raj-436793409"><img src="https://img.shields.io/badge/LinkedIn-Amrit%20Raj-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="mailto:amritraj08oct@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail" /></a>
+[LinkedIn](https://www.linkedin.com/in/amrit-raj-436793409) · [Email](mailto:amritraj08oct@gmail.com) · [Repositories](https://github.com/amritraj08oct-droid?tab=repositories)
 
 </div>
 
----
+I'm a B.Tech CSE student at Sister Nivedita University, building my foundations in software engineering through practical projects and data structures. I'm interested in AI applications, hackathons and learning how to turn everyday problems into useful software.
 
-## 🚀 About Me
+## Developer workspace
 
-- 🎓 **B.Tech in Computer Science & Engineering** — Sister Nivedita University
-- 📍 Kolkata, West Bengal, India
-- 📚 Currently focusing on **DSA, Java OOP, C/C++, Git & GitHub**
-- 🤖 Exploring **Generative AI and LLM applications** step by step
-- 🏆 Interested in **hackathons, open source and collaborative projects**
-- 💡 Building toward my first strong portfolio of real-world projects
-- 🎯 Goal: become a strong software engineer with solid CS fundamentals
+| Working with | Currently learning |
+| :--- | :--- |
+| `C` · `C++` · `Java` · `Python` | Data structures & algorithms |
+| `Git` · `GitHub` · `VS Code` | DBMS · SQL · Java OOP |
+| `HTML` · `CSS` · `JavaScript` · `Linux` | Applied AI and software development |
 
----
+## Featured work
 
-## 💻 Tech Stack
+| Project | What I'm exploring |
+| :--- | :--- |
+| **[DSA in C](https://github.com/amritraj08oct-droid/dsa-in-c)** | A topic-organized practice library for algorithms and data structures in C. |
+| **[MediConsensus AI](https://github.com/amritraj08oct-droid/MediConsensus-AI)** | An educational adaptation of Octochains demonstrating parallel specialist agents and a consensus coordinator. Not a clinical diagnostic tool. |
+| **Nukkad-Eats** | Hackathon concept: finding nearby meals that fit a ₹100 budget. Exploring local food discovery and simple, budget-first UX. |
 
-### Languages
+## DSA lab
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python&perline=4" />
-</p>
+<a href="https://github.com/amritraj08oct-droid/dsa-in-c"><img src="assets/dsa-dashboard.svg" alt="DSA source-file inventory by topic and latest repository commit" width="100%" /></a>
 
-### Tools & Development
+[Explore arrays](https://github.com/amritraj08oct-droid/dsa-in-c/tree/main/Arrays) · [Linked lists](https://github.com/amritraj08oct-droid/dsa-in-c/tree/main/Linked-List) · [Stacks](https://github.com/amritraj08oct-droid/dsa-in-c/tree/main/Stack) · [Queues](https://github.com/amritraj08oct-droid/dsa-in-c/tree/main/Queue) · [Sorting](https://github.com/amritraj08oct-droid/dsa-in-c/tree/main/Sorting)
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,html,css,js&perline=7" />
-</p>
+## Activity
 
-### Currently Learning
+<a href="https://github.com/amritraj08oct-droid/dsa-in-c/commits/main/"><img src="assets/repo-activity.svg" alt="Actual weekly commits to the DSA repository and its three latest commits" width="100%" /></a>
 
-`Data Structures & Algorithms` · `Java OOP` · `Problem Solving` · `Git/GitHub` · `Generative AI`
+The two cards above are generated from the public DSA repository, not estimated problem counts or account-wide contributions. [See the dashboard generator](scripts/update-dashboard.py).
 
----
-
-## 🔥 Featured Work
-
-### 🍔 Nukkad-Eats
-**A hackathon-focused idea for discovering what you can eat nearby within a fixed budget.**
-
-> Core idea: **“What can I eat near me for ₹100?”**
-
-The project focuses on budget-aware food discovery, simple UX, and a practical local problem. The concept is currently being developed as a hackathon project.
-
-### 🐍 GitHub Contribution Snake
-
+<details>
+<summary>Contribution snake</summary>
+<br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/gh-pages/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/gh-pages/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/amritraj08oct-droid/amritraj08oct-droid/gh-pages/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
 </picture>
+</details>
 
----
+## Next milestones
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amritraj08oct-droid&theme=tokyonight&v=2" alt="Amrit's GitHub stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amritraj08oct-droid&theme=tokyonight&v=2" alt="Top languages" />
-
-</div>
-
----
-
-## 🎯 2026 Goals
-
-- [ ] Build and publish **5+ meaningful projects**
-- [ ] Complete a structured **DSA in C/C++** journey
-- [ ] Build and deploy my **first portfolio website**
-- [ ] Participate in more **hackathons**
-- [ ] Make my first meaningful **open-source contribution**
-- [ ] Strengthen **Java + OOP + backend fundamentals**
-- [ ] Explore practical **AI/LLM applications**
-
----
-
-## 🏆 Hackathons & Learning
-
-I enjoy turning simple problems into practical product ideas and working with teams during hackathons. I’m currently building my project portfolio from the ground up while continuing my academic and self-learning journey.
-
----
-
-## 📫 Let's Connect
-
-If you're interested in **CSE projects, DSA, hackathons, AI applications, or collaboration**, feel free to connect with me.
+- Build and publish projects with clear documentation and reproducible demos.
+- Strengthen DSA, Java and database fundamentals.
+- Explore AI applications and contribute meaningfully to open-source projects.
+- Participate in hackathons and work toward software engineering internships.
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+**Learn. Build. Improve. Repeat.**
 
-**Keep learning. Keep building. Keep shipping. 🚀**
+Open to collaboration on student projects, hackathons and learning together.
 
 </div>
