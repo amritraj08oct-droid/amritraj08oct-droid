@@ -11,7 +11,7 @@
 <text x="336" y="119" fill="#bb9aff" font-size="29" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">9</text>
 <text x="336" y="143" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Topic folders</text>
 <rect x="610" y="82" width="280" height="77" rx="12" fill="#1b1b35" stroke="#302742"/>
-<text x="626" y="119" fill="#a6e3cf" font-size="22" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">15 Oct 2026</text>
+<text x="626" y="119" fill="#a6e3cf" font-size="22" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">16 Dec 2026</text>
 <text x="626" y="143" fill="#c0b5d6" font-size="15" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Latest repository commit (UTC)</text>
 <text x="30" y="191" fill="#f4efff" font-size="17" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">File inventory by topic</text>
 <text x="890" y="191" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">Files, not problems solved</text>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="389" viewBox="0 0 920 389" role="img" aria-labelledby="title desc">
-<title id="title">DSA repository commit history</title><desc id="desc">Commits to dsa-in-c main, per UTC week beginning 2026-08-31: 7, 7, 7, 6, 4, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0</desc>
+<title id="title">DSA repository commit history</title><desc id="desc">Commits to dsa-in-c main, per UTC week beginning 2026-08-31: 7, 7, 7, 6, 4, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 2</desc>
 <rect x="1" y="1" width="918" height="387" rx="18" fill="#0e1324" stroke="#302742"/>
 <text x="30" y="35" fill="#bb9aff" font-size="14" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">ACTIVITY / DSA LAB</text>
 <text x="30" y="63" fill="#f4efff" font-size="24" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">16-week commit history</text>
-<text x="890" y="36" fill="#a6e3cf" font-size="16" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">37 repo commits</text>
+<text x="890" y="36" fill="#a6e3cf" font-size="16" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">39 repo commits</text>
 <path d="M30 209H890" stroke="#302742" stroke-width="1"/>
 <rect x="36" y="105" width="29" height="104" rx="1" fill="#9772e7"/>
 <path d="M36 105l9 -6h29l-9 6z" fill="#bb9aff"/>
@@ -73,21 +73,21 @@
 <path d="M821 206l9 -6v3l-9 6z" fill="#2b2637"/>
 <text x="809" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
 <text x="809" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">07 Dec</text>
-<rect x="846" y="206" width="29" height="3" rx="1" fill="#37304a"/>
-<path d="M846 206l9 -6h29l-9 6z" fill="#514666"/>
-<path d="M875 206l9 -6v3l-9 6z" fill="#2b2637"/>
-<text x="863" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
+<rect x="846" y="179" width="29" height="30" rx="1" fill="#9772e7"/>
+<path d="M846 179l9 -6h29l-9 6z" fill="#bb9aff"/>
+<path d="M875 179l9 -6v30l-9 6z" fill="#64509e"/>
+<text x="863" y="167" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">2</text>
 <text x="863" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">14 Dec</text>
 <text x="30" y="251" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Weeks start Monday · UTC · dsa-in-c main only</text>
 <path d="M30 266H890" stroke="#302742"/>
 <text x="30" y="291" fill="#f4efff" font-size="17" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">Latest commits</text>
-<text x="30" y="319" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">b50be9d</text>
-<text x="115" y="319" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Add sliding window average in C</text>
-<text x="890" y="319" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">15 Oct 2026</text>
-<text x="30" y="343" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">52b462d</text>
-<text x="115" y="343" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Add sliding window sum in C</text>
-<text x="890" y="343" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">14 Oct 2026</text>
-<text x="30" y="367" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">177a758</text>
-<text x="115" y="367" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Add first negative in every sliding window</text>
-<text x="890" y="367" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">12 Oct 2026</text>
+<text x="30" y="319" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">74bd29b</text>
+<text x="115" y="319" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Publish DSA learning lab upgrade Turn DSA in C into a documented...</text>
+<text x="890" y="319" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">16 Dec 2026</text>
+<text x="30" y="343" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">534b62a</text>
+<text x="115" y="343" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Upgrade DSA learning lab with documentation, verified checks and...</text>
+<text x="890" y="343" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">16 Dec 2026</text>
+<text x="30" y="367" fill="#bb9aff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">b50be9d</text>
+<text x="115" y="367" fill="#f4efff" font-size="14" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Add sliding window average in C</text>
+<text x="890" y="367" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="end">15 Oct 2026</text>
 </svg>
