@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="389" viewBox="0 0 920 389" role="img" aria-labelledby="title desc">
-<title id="title">DSA repository commit history</title><desc id="desc">Commits to dsa-in-c main, per UTC week beginning 2026-08-31: 7, 7, 7, 6, 4, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 2</desc>
+<title id="title">DSA repository commit history</title><desc id="desc">Commits to dsa-in-c main, per UTC week beginning 2026-09-07: 7, 7, 6, 4, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0</desc>
 <rect x="1" y="1" width="918" height="387" rx="18" fill="#0e1324" stroke="#302742"/>
 <text x="30" y="35" fill="#bb9aff" font-size="14" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="start">ACTIVITY / DSA LAB</text>
 <text x="30" y="63" fill="#f4efff" font-size="24" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">16-week commit history</text>
-<text x="890" y="36" fill="#a6e3cf" font-size="16" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">39 repo commits</text>
+<text x="890" y="36" fill="#a6e3cf" font-size="16" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="end">32 repo commits</text>
 <path d="M30 209H890" stroke="#302742" stroke-width="1"/>
 <rect x="36" y="105" width="29" height="104" rx="1" fill="#9772e7"/>
 <path d="M36 105l9 -6h29l-9 6z" fill="#bb9aff"/>
 <path d="M65 105l9 -6v104l-9 6z" fill="#64509e"/>
 <text x="53" y="93" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">7</text>
-<text x="53" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">31 Aug</text>
+<text x="53" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">07 Sep</text>
 <rect x="90" y="105" width="29" height="104" rx="1" fill="#9772e7"/>
 <path d="M90 105l9 -6h29l-9 6z" fill="#bb9aff"/>
 <path d="M119 105l9 -6v104l-9 6z" fill="#64509e"/>
 <text x="107" y="93" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">7</text>
-<rect x="144" y="105" width="29" height="104" rx="1" fill="#9772e7"/>
-<path d="M144 105l9 -6h29l-9 6z" fill="#bb9aff"/>
-<path d="M173 105l9 -6v104l-9 6z" fill="#64509e"/>
-<text x="161" y="93" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">7</text>
-<text x="161" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">14 Sep</text>
-<rect x="198" y="120" width="29" height="89" rx="1" fill="#9772e7"/>
-<path d="M198 120l9 -6h29l-9 6z" fill="#bb9aff"/>
-<path d="M227 120l9 -6v89l-9 6z" fill="#64509e"/>
-<text x="215" y="108" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">6</text>
-<rect x="252" y="150" width="29" height="59" rx="1" fill="#9772e7"/>
-<path d="M252 150l9 -6h29l-9 6z" fill="#bb9aff"/>
-<path d="M281 150l9 -6v59l-9 6z" fill="#64509e"/>
-<text x="269" y="138" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">4</text>
-<text x="269" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">28 Sep</text>
+<rect x="144" y="120" width="29" height="89" rx="1" fill="#9772e7"/>
+<path d="M144 120l9 -6h29l-9 6z" fill="#bb9aff"/>
+<path d="M173 120l9 -6v89l-9 6z" fill="#64509e"/>
+<text x="161" y="108" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">6</text>
+<text x="161" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">21 Sep</text>
+<rect x="198" y="150" width="29" height="59" rx="1" fill="#9772e7"/>
+<path d="M198 150l9 -6h29l-9 6z" fill="#bb9aff"/>
+<path d="M227 150l9 -6v59l-9 6z" fill="#64509e"/>
+<text x="215" y="138" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">4</text>
+<rect x="252" y="164" width="29" height="45" rx="1" fill="#9772e7"/>
+<path d="M252 164l9 -6h29l-9 6z" fill="#bb9aff"/>
+<path d="M281 164l9 -6v45l-9 6z" fill="#64509e"/>
+<text x="269" y="152" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">3</text>
+<text x="269" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">05 Oct</text>
 <rect x="306" y="164" width="29" height="45" rx="1" fill="#9772e7"/>
 <path d="M306 164l9 -6h29l-9 6z" fill="#bb9aff"/>
 <path d="M335 164l9 -6v45l-9 6z" fill="#64509e"/>
 <text x="323" y="152" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">3</text>
-<rect x="360" y="164" width="29" height="45" rx="1" fill="#9772e7"/>
-<path d="M360 164l9 -6h29l-9 6z" fill="#bb9aff"/>
-<path d="M389 164l9 -6v45l-9 6z" fill="#64509e"/>
-<text x="377" y="152" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">3</text>
-<text x="377" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">12 Oct</text>
+<rect x="360" y="206" width="29" height="3" rx="1" fill="#37304a"/>
+<path d="M360 206l9 -6h29l-9 6z" fill="#514666"/>
+<path d="M389 206l9 -6v3l-9 6z" fill="#2b2637"/>
+<text x="377" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
+<text x="377" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">19 Oct</text>
 <rect x="414" y="206" width="29" height="3" rx="1" fill="#37304a"/>
 <path d="M414 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M443 206l9 -6v3l-9 6z" fill="#2b2637"/>
@@ -45,7 +45,7 @@
 <path d="M468 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M497 206l9 -6v3l-9 6z" fill="#2b2637"/>
 <text x="485" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
-<text x="485" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">26 Oct</text>
+<text x="485" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">02 Nov</text>
 <rect x="522" y="206" width="29" height="3" rx="1" fill="#37304a"/>
 <path d="M522 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M551 206l9 -6v3l-9 6z" fill="#2b2637"/>
@@ -54,7 +54,7 @@
 <path d="M576 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M605 206l9 -6v3l-9 6z" fill="#2b2637"/>
 <text x="593" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
-<text x="593" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">09 Nov</text>
+<text x="593" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">16 Nov</text>
 <rect x="630" y="206" width="29" height="3" rx="1" fill="#37304a"/>
 <path d="M630 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M659 206l9 -6v3l-9 6z" fill="#2b2637"/>
@@ -63,21 +63,21 @@
 <path d="M684 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M713 206l9 -6v3l-9 6z" fill="#2b2637"/>
 <text x="701" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
-<text x="701" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">23 Nov</text>
+<text x="701" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">30 Nov</text>
 <rect x="738" y="206" width="29" height="3" rx="1" fill="#37304a"/>
 <path d="M738 206l9 -6h29l-9 6z" fill="#514666"/>
 <path d="M767 206l9 -6v3l-9 6z" fill="#2b2637"/>
 <text x="755" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
-<rect x="792" y="206" width="29" height="3" rx="1" fill="#37304a"/>
-<path d="M792 206l9 -6h29l-9 6z" fill="#514666"/>
-<path d="M821 206l9 -6v3l-9 6z" fill="#2b2637"/>
-<text x="809" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
-<text x="809" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">07 Dec</text>
-<rect x="846" y="179" width="29" height="30" rx="1" fill="#9772e7"/>
-<path d="M846 179l9 -6h29l-9 6z" fill="#bb9aff"/>
-<path d="M875 179l9 -6v30l-9 6z" fill="#64509e"/>
-<text x="863" y="167" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">2</text>
-<text x="863" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">14 Dec</text>
+<rect x="792" y="179" width="29" height="30" rx="1" fill="#9772e7"/>
+<path d="M792 179l9 -6h29l-9 6z" fill="#bb9aff"/>
+<path d="M821 179l9 -6v30l-9 6z" fill="#64509e"/>
+<text x="809" y="167" fill="#f4efff" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">2</text>
+<text x="809" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">14 Dec</text>
+<rect x="846" y="206" width="29" height="3" rx="1" fill="#37304a"/>
+<path d="M846 206l9 -6h29l-9 6z" fill="#514666"/>
+<path d="M875 206l9 -6v3l-9 6z" fill="#2b2637"/>
+<text x="863" y="194" fill="#c0b5d6" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" text-anchor="middle">0</text>
+<text x="863" y="231" fill="#c0b5d6" font-size="11" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">21 Dec</text>
 <text x="30" y="251" fill="#c0b5d6" font-size="13" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="400" text-anchor="start">Weeks start Monday · UTC · dsa-in-c main only</text>
 <path d="M30 266H890" stroke="#302742"/>
 <text x="30" y="291" fill="#f4efff" font-size="17" font-family="Segoe UI, DejaVu Sans, sans-serif" font-weight="700" text-anchor="start">Latest commits</text>
